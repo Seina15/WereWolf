@@ -1,0 +1,15 @@
+# Pythonキャッシュファイル
+__pycache__/
+*.pyc
+
+# 画像
+Wolf/images/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# サウンド
+Wolf/sound/
+*.mp3
+*.wav
